@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.0
+
+* **Breaking:** requires Java 21 or newer (previously Java 8)
+* Upgrade `tika-core` from 2.9.4 to 4.2.0 to address CVE-2025-66516 (XXE in `tika-core` < 3.2.2)
+* Add unit tests for attachment MIME type detection
+* CI runs on Java 21 through 25
+
 ## 1.13.0
 
 * A new feature (metadata on InboundMessage)

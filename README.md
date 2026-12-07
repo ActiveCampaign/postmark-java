@@ -7,6 +7,8 @@
 [![License](http://img.shields.io/badge/license-MIT-blue.svg?style=flat)](http://www.opensource.org/licenses/MIT)
 [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.postmarkapp/postmark/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.postmarkapp/postmark)
 
+:star: :star: **IMPORTANT UPDATE** :star: :star: **As of version 2.0.0, this library requires Java 21 or newer.** Stay on 1.13.0 if you need an older runtime, but note it bundles a `tika-core` version affected by CVE-2025-66516.
+
 :star: :star: **IMPORTANT UPDATE** :star: :star: **As of version 1.9.0, we migrated from groupid ```com.wildbit.java``` to ```com.postmarkapp```.**
 Please update your pom.xml file with new groupid and your imports to use the latest versions of the library. 
 
@@ -15,7 +17,7 @@ Check out the new groupid in pom example below, under [installation section](#in
 Postmark allows you to send your application's emails with high delivery rates, including bounce/spam processing and detailed statistics. 
 In addition, Postmark can parse incoming emails which are forwarded back to your application.
 
-The Postmark Java Library makes it easier to use the Postmark API from your Java 8+ projects without having to build your own API calls. 
+The Postmark Java Library makes it easier to use the Postmark API from your Java 21+ projects without having to build your own API calls. 
 
 ## Usage
 
